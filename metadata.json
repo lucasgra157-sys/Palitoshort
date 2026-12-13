@@ -1,0 +1,6 @@
+{
+  "name": "Fábrica Kids Studio — Gravador 1080×1920",
+  "description": "Estúdio interativo em 1080×1920 para gravar vídeos Shorts infantis com sequências programáveis até 2m50s, múltiplos modelos de montagem e SEO automático.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
